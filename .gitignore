@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector stores / generated files
+vectorstore/
+*.db
+*.faiss
+*.pkl
+
+# Logs / temp
+*.log
+*.tmp
